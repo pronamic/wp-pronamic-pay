@@ -164,6 +164,7 @@
 			"vendor/bin/wp i18n make-pot ./build/pronamic-ideal/ --slug=pronamic-ideal --exclude=js/dist/*.js",
 			"vendor/bin/wp i18n make-json ./build/pronamic-ideal/languages/",
 			"vendor/bin/wp i18n make-mo ./build/pronamic-ideal/languages/",
+			"rm -f ./build/pronamic-ideal.$(php -r 'echo json_decode( file_get_contents( \"package.json\" ) )->version;').zip",
 			"vendor/bin/wp dist-archive ./build/pronamic-ideal/ --plugin-dirname=pronamic-ideal --force"
 		],
 		"make-pot": [
