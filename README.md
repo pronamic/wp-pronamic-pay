@@ -85,6 +85,41 @@ output of an WordPress website and changes 'http' URLs to 'https' URLs, this
 results in OmniKassa data that no longer matches the signature.
 
 
+## Development
+
+```sh
+composer install
+npm install
+npx wp-env start
+```
+
+The `.wp-env.json` maps the source to `wp-content/plugins/pronamic-ideal-dev` and the build to `wp-content/plugins/pronamic-ideal`.
+
+### Screenshots
+
+The screenshots in [`.wordpress-org/`](.wordpress-org/) are generated with [Playwright](https://playwright.dev/), see [`scripts/screenshots/`](scripts/screenshots/). They use the build, so run `composer build` first.
+
+```sh
+npx playwright install chromium
+composer build
+npx wp-env start
+npm run screenshots
+```
+
+The numbers of the screenshots match the `== Screenshots ==` section in [`readme.txt`](readme.txt), the captions in that section are the titles in the frames.
+
+The screenshots temporarily change the `wp-env` site and restore everything afterwards:
+
+- [`seed.php`](scripts/screenshots/seed.php) adds fictitious gateway configurations, payments and subscriptions, without real credentials and without requests to payment providers.
+- The other plugins are deactivated, WooCommerce and Gravity Forms are activated for their screenshots.
+- The site language, the site title and the default gateway are changed.
+
+Gravity Forms comes from the private `pronamic/gravityforms` repository. Without it, screenshots 12 and 13 are skipped and keep their current version.
+
+The raw screenshots are saved in `build/screenshots/` and then framed on a purple background into `.wordpress-org/`. To adjust only the frame, run `npm run screenshots:frame`; no WordPress needed. If `wp-env` runs on another port than 8888, set `WP_BASE_URL`, for example `WP_BASE_URL=http://localhost:8896 npm run screenshots`.
+
+If a run is interrupted, `npm run screenshots:clean` removes the demo data and restores the options. To look at the demo data in the admin, run `npm run screenshots:seed`.
+
 ## Links
 
 *	[Pronamic](https://www.pronamic.eu/)

@@ -34,12 +34,18 @@
 		"clsx": "^2.1.1"
 	},
 	"devDependencies": {
+		"@playwright/test": "^1.65.1",
+		"@wordpress/e2e-test-utils-playwright": "^3.3.0",
 		"@wordpress/env": "^12.1.0",
 		"@wordpress/scripts": "^37.1.0"
 	},
 	"private": true,
 	"prettier": "@wordpress/prettier-config",
 	"scripts": {
-		"lint:pkg-json": "wp-scripts lint-pkg-json"
+		"lint:pkg-json": "wp-scripts lint-pkg-json",
+		"screenshots": "wp-scripts test-playwright --config scripts/screenshots/playwright.config.js && npm run screenshots:frame",
+		"screenshots:clean": "wp-env run cli wp eval-file wp-content/plugins/pronamic-ideal-dev/scripts/screenshots/seed.php clean all",
+		"screenshots:frame": "node scripts/screenshots/frame.js",
+		"screenshots:seed": "wp-env run cli wp eval-file wp-content/plugins/pronamic-ideal-dev/scripts/screenshots/seed.php seed core"
 	}
 }
