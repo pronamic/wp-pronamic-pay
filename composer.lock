@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "602da0bfb1e251830d3db8e5c83f6b03",
+    "content-hash": "d415c87a6b6d3c5b72f38054d435d8b3",
     "packages": [
         {
             "name": "automattic/jetpack-autoloader",
@@ -2207,42 +2207,42 @@
         },
         {
             "name": "wp-pay-extensions/restrict-content-pro",
-            "version": "v4.11.1",
+            "version": "v5.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pronamic/wp-pronamic-pay-restrict-content-pro.git",
-                "reference": "5378643fdf16750be1c199b0bc580f15be9d9633"
+                "reference": "8aaf4ac0fda7c923dcf0ea869538c357ec25787d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pronamic/wp-pronamic-pay-restrict-content-pro/zipball/5378643fdf16750be1c199b0bc580f15be9d9633",
-                "reference": "5378643fdf16750be1c199b0bc580f15be9d9633",
+                "url": "https://api.github.com/repos/pronamic/wp-pronamic-pay-restrict-content-pro/zipball/8aaf4ac0fda7c923dcf0ea869538c357ec25787d",
+                "reference": "8aaf4ac0fda7c923dcf0ea869538c357ec25787d",
                 "shasum": ""
             },
             "require": {
                 "automattic/jetpack-autoloader": "^3.0 || ^4.0 || ^5.0 || ^6.0",
-                "php": ">=8.2",
-                "pronamic/wp-money": "^2.4",
+                "composer/installers": "^2.3",
+                "php": ">=8.3",
+                "pronamic/wp-money": "^2.5",
                 "pronamic/wp-number": "^1.4",
                 "woocommerce/action-scheduler": "^3.9 || ^4.0",
-                "wp-pay-gateways/mollie": "^4.15",
-                "wp-pay/core": "^4.28"
+                "wp-pay/core": "^4.35"
             },
             "require-dev": {
-                "php-coveralls/php-coveralls": "^2.5",
-                "phpmd/phpmd": "^2.7",
-                "phpstan/extension-installer": "^1.3",
-                "phpstan/phpstan": "^1.11",
-                "pronamic/pronamic-cli": "^1.0",
-                "pronamic/wp-coding-standards": "^2.1",
-                "rector/rector": "^1.2",
-                "roots/wordpress": "^6.0",
-                "szepeviktor/phpstan-wordpress": "^1.3",
-                "vimeo/psalm": "^5.24",
-                "wp-cli/wp-cli": "^2.10",
-                "wp-phpunit/wp-phpunit": "^6.5",
-                "wpackagist-plugin/restrict-content": "^3.2",
-                "yoast/phpunit-polyfills": "^2.0"
+                "php-coveralls/php-coveralls": "^2.9",
+                "phpmd/phpmd": "^3.0",
+                "phpstan/extension-installer": "^1.4",
+                "phpstan/phpstan": "^2.3",
+                "pronamic/wp-coding-standards": "^2.5",
+                "rector/rector": "^2.8",
+                "roots/wordpress": "^7.1",
+                "szepeviktor/phpstan-wordpress": "^2.0",
+                "vimeo/psalm": "^6.5",
+                "wp-cli/dist-archive-command": "*",
+                "wp-cli/wp-cli-bundle": "*",
+                "wp-phpunit/wp-phpunit": "^7.1",
+                "wp-plugin/restrict-content": "^4.0",
+                "yoast/phpunit-polyfills": "^4.0"
             },
             "type": "wordpress-plugin",
             "extra": {
@@ -2296,8 +2296,8 @@
                 "issues": "https://github.com/wp-pay-extensions/restrict-content-pro/issues",
                 "source": "https://github.com/wp-pay-extensions/restrict-content-pro"
             },
-            "time": "2026-11-02T14:32:48+00:00",
-            "published-time": "2026-11-02T14:32:53+00:00"
+            "time": "2026-11-26T12:45:28+00:00",
+            "published-time": "2026-11-26T12:46:16+00:00"
         },
         {
             "name": "wp-pay-extensions/woocommerce",
@@ -2900,37 +2900,51 @@
         },
         {
             "name": "wp-pay-gateways/pay-nl",
-            "version": "v4.7.0",
+            "version": "v4.8.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pronamic/wp-pronamic-pay-pay-nl.git",
-                "reference": "b88387f961e454292de72cb3d10dbff3b6148c2a"
+                "reference": "fb619d4650f272889ae99a1cfbe6061378a8bdea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pronamic/wp-pronamic-pay-pay-nl/zipball/b88387f961e454292de72cb3d10dbff3b6148c2a",
-                "reference": "b88387f961e454292de72cb3d10dbff3b6148c2a",
+                "url": "https://api.github.com/repos/pronamic/wp-pronamic-pay-pay-nl/zipball/fb619d4650f272889ae99a1cfbe6061378a8bdea",
+                "reference": "fb619d4650f272889ae99a1cfbe6061378a8bdea",
                 "shasum": ""
             },
             "require": {
-                "php": ">=7.4",
-                "wp-pay/core": "^4.6"
+                "automattic/jetpack-autoloader": "^3.0 || ^4.0 || ^5.0 || ^6.0",
+                "php": ">=8.3",
+                "pronamic/wp-http": "^1.2",
+                "wp-pay/core": "^4.35"
             },
             "require-dev": {
-                "bamarni/composer-bin-plugin": "^1.4",
-                "overtrue/phplint": "^4.4",
-                "php-coveralls/php-coveralls": "^2.5",
-                "phpmd/phpmd": "^2.7",
-                "phpstan/phpstan": "^1.11",
-                "pronamic/pronamic-cli": "^1.1",
-                "pronamic/wp-coding-standards": "^1.3",
-                "roots/wordpress": "^6.0",
-                "szepeviktor/phpstan-wordpress": "^1.3",
-                "vimeo/psalm": "^5.25",
-                "wp-phpunit/wp-phpunit": "^6.1",
-                "yoast/phpunit-polyfills": "^1.0"
+                "humanmade/psalm-plugin-wordpress": "^3.1",
+                "overtrue/phplint": "^9.1",
+                "php-coveralls/php-coveralls": "^2.7",
+                "phpmd/phpmd": "^2.15",
+                "phpstan/extension-installer": "^1.4",
+                "phpstan/phpstan": "^2.3",
+                "phpunit/phpunit": "^9.6",
+                "pronamic/wp-coding-standards": "^2.2",
+                "rector/rector": "^2.6",
+                "roots/wordpress": "^6.9",
+                "szepeviktor/phpstan-wordpress": "^2.0",
+                "vimeo/psalm": "^6.0",
+                "wp-cli/dist-archive-command": "*",
+                "wp-cli/wp-cli-bundle": "*",
+                "wp-phpunit/wp-phpunit": "^6.5",
+                "wp-plugin/sqlite-database-integration": "^3.1",
+                "yoast/phpunit-polyfills": "^2.0"
             },
             "type": "wordpress-plugin",
+            "extra": {
+                "installer-paths": {
+                    "vendor/{$vendor}/{$name}/": [
+                        "type:wordpress-plugin"
+                    ]
+                }
+            },
             "autoload": {
                 "psr-4": {
                     "Pronamic\\WordPress\\Pay\\Gateways\\PayNL\\": "src/"
@@ -2967,24 +2981,24 @@
             ],
             "support": {
                 "email": "support@wp-pay.org",
-                "issues": "https://github.com/wp-pay-gateways/pay-nl/issues",
-                "source": "https://github.com/wp-pay-gateways/pay-nl"
+                "issues": "https://github.com/pronamic/wp-pronamic-pay-pay-nl/issues",
+                "source": "https://github.com/pronamic/wp-pronamic-pay-pay-nl"
             },
-            "time": "2026-01-05T13:15:48+00:00",
-            "published-time": "2026-01-05T13:16:00+00:00"
+            "time": "2026-11-30T18:22:32+00:00",
+            "published-time": "2026-11-30T18:23:30+00:00"
         },
         {
             "name": "wp-pay/core",
-            "version": "v4.35.0",
+            "version": "v4.36.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pronamic/wp-pay-core.git",
-                "reference": "522ffb241ea0fb99b3aa72d8862ea4ce3f3adce0"
+                "reference": "d42a9d3037d2d1a71dfb9eed1780ee0e4fc13860"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pronamic/wp-pay-core/zipball/522ffb241ea0fb99b3aa72d8862ea4ce3f3adce0",
-                "reference": "522ffb241ea0fb99b3aa72d8862ea4ce3f3adce0",
+                "url": "https://api.github.com/repos/pronamic/wp-pay-core/zipball/d42a9d3037d2d1a71dfb9eed1780ee0e4fc13860",
+                "reference": "d42a9d3037d2d1a71dfb9eed1780ee0e4fc13860",
                 "shasum": ""
             },
             "require": {
@@ -2992,7 +3006,7 @@
                 "ext-dom": "*",
                 "ext-libxml": "*",
                 "ext-simplexml": "*",
-                "php": ">=8.2",
+                "php": ">=8.3",
                 "pronamic/wp-datetime": "^2.2",
                 "pronamic/wp-html": "^2.2",
                 "pronamic/wp-http": "^1.2",
@@ -3010,17 +3024,19 @@
                 "phpmd/phpmd": "^2.9",
                 "phpstan/extension-installer": "^1.3",
                 "phpstan/phpstan": "^2.1",
-                "pronamic/pronamic-cli": "^1.1",
+                "phpunit/phpunit": "^10.5",
                 "pronamic/wp-coding-standards": "^2.4",
                 "pronamic/wp-documentor": "^1.4",
                 "rector/rector": "^2.3",
-                "roots/wordpress": "^6.8",
+                "roots/wordpress": "^7.1",
                 "szepeviktor/phpstan-wordpress": "^2.0",
                 "vimeo/psalm": "^5.24",
                 "wordpress/sqlite-database-integration": "^2.1",
+                "wp-cli/dist-archive-command": "*",
                 "wp-cli/wp-cli": "^2.3",
-                "wp-phpunit/wp-phpunit": "^6.1",
-                "yoast/phpunit-polyfills": "^4.0"
+                "wp-cli/wp-cli-bundle": "*",
+                "wp-phpunit/wp-phpunit": "^7.1",
+                "yoast/phpunit-polyfills": "^2.0"
             },
             "type": "wordpress-plugin",
             "autoload": {
@@ -3064,8 +3080,8 @@
                 "issues": "https://github.com/wp-pay/core/issues",
                 "source": "https://github.com/wp-pay/core"
             },
-            "time": "2026-09-28T10:07:28+00:00",
-            "published-time": "2026-09-28T10:08:12+00:00"
+            "time": "2026-11-30T20:00:18+00:00",
+            "published-time": "2026-11-30T20:00:30+00:00"
         },
         {
             "name": "wp-pay/fundraising",

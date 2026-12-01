@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-05-07T11:30:59+00:00\n"
-"PO-Revision-Date: 2026-11-18T10:03:14+00:00\n"
+"PO-Revision-Date: 2026-11-30T20:07:10+00:00\n"
 "Language: nl_NL@formal\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.5\n"
@@ -29,7 +29,7 @@ msgstr ""
 #: packages/wp-pay-gateways/adyen/src/Integration.php:570
 #: packages/wp-pay-gateways/adyen/src/Integration.php:683
 #: packages/wp-pay/core/src/Admin/AdminHealth.php:86
-#: packages/wp-pay/core/src/Admin/AdminModule.php:870
+#: packages/wp-pay/core/src/Admin/AdminModule.php:868
 #: packages/wp-pay/core/src/Blocks/BlocksModule.php:46
 #: packages/wp-pay/core/src/HomeUrlController.php:90
 #: packages/wp-pay/core/src/LicenseManager.php:446
@@ -61,8 +61,8 @@ msgstr ""
 #: packages/wp-pay-extensions/give/src/Gateway.php:69
 #: packages/wp-pay-extensions/give/src/Gateway.php:79
 #: packages/wp-pay-extensions/memberpress/src/Gateways/Gateway.php:81
-#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:138
-#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:163
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:330
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:357
 #: packages/wp-pay-extensions/woocommerce/src/Extension.php:219
 #: packages/wp-pay-extensions/woocommerce/src/Gateway.php:124
 #: packages/wp-pay-extensions/woocommerce/src/Gateway.php:125
@@ -221,12 +221,12 @@ msgid "Support for the Gravity Forms plugin within a WordPress multisite is enha
 msgstr "De ondersteuning voor Gravity Forms binnen de Pronamic Pay plugin in een multisite WordPress website is verbeterd. De extensie wordt niet langer ingeladen als de Gravity Forms plugin op een website binnen de multisite niet actief is. Daarnaast hebben we verbeteringen doorgevoerd in de internationalisering van de Gravity Forms extensie. Een aantal teksten en instelingen zijn nu beter te vertalen. We hebben hier zelfs rekening gehouden met talen waarbij de schrijfrichting van rechts naar links is."
 
 #: admin/tab-new.php:113
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:538
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:546
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:554
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:562
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:740
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:826
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:544
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:552
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:560
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:568
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:746
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:832
 msgid "Restrict Content Pro"
 msgstr "Restrict Content Pro"
 
@@ -414,7 +414,7 @@ msgid "A row of icons of the most important payment methods."
 msgstr ""
 
 #: packages/pronamic/wp-datetime/src/DateTimeTrait.php:234
-#: packages/wp-pay/core/src/Plugin.php:643
+#: packages/wp-pay/core/src/Plugin.php:641
 msgctxt "default datetime format"
 msgid "D j M Y \\a\\t H:i"
 msgstr "D j M Y \\o\\m H:i"
@@ -1555,8 +1555,8 @@ msgstr "Formulier toevoegen"
 #: packages/wp-pay-extensions/formidable-forms/views/payment-settings.php:47
 #: packages/wp-pay-extensions/woocommerce/views/admin-meta-box-woocommerce-order.php:40
 #: packages/wp-pay-gateways/adyen/views/checkout-drop-in.php:65
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:194
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:321
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:196
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:323
 #: packages/wp-pay/core/views/meta-box-payment-info.php:90
 #: packages/wp-pay/core/views/meta-box-payment-refunds.php:30
 #: packages/wp-pay/core/views/meta-box-payment-subscription.php:81
@@ -1670,7 +1670,7 @@ msgstr "Titel"
 
 #: packages/pronamic/wp-pronamic-pay-forms/src/FormPostType.php:157
 #: packages/pronamic/wp-pronamic-pay-forms/views/meta-box-form-options.php:25
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:191
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:193
 #: packages/wp-pay/core/views/meta-box-payment-info.php:176
 #: packages/wp-pay/core/views/meta-box-subscription-info.php:62
 msgid "Gateway"
@@ -1684,9 +1684,9 @@ msgstr "Gateway"
 #: packages/wp-pay/core/src/Admin/AdminHealth.php:248
 #: packages/wp-pay/core/src/Admin/AdminHealth.php:281
 #: packages/wp-pay/core/src/Admin/AdminHealth.php:310
-#: packages/wp-pay/core/src/Admin/AdminModule.php:811
-#: packages/wp-pay/core/src/Admin/AdminModule.php:812
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:590
+#: packages/wp-pay/core/src/Admin/AdminModule.php:809
+#: packages/wp-pay/core/src/Admin/AdminModule.php:810
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:592
 #: packages/wp-pay/core/src/Payments/PaymentPostType.php:46
 #: packages/wp-pay/core/src/Payments/PaymentPostType.php:48
 #: packages/wp-pay/core/src/Payments/PaymentPostType.php:59
@@ -1706,8 +1706,8 @@ msgstr "Shortcode"
 #: packages/wp-pay-extensions/gravityforms/src/AdminPaymentFormPostType.php:61
 #: packages/wp-pay-gateways/adyen/views/checkout-drop-in.php:59
 #: packages/wp-pay/core/src/Admin/AdminGatewayPostType.php:77
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:195
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:324
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:197
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:326
 #: packages/wp-pay/core/views/meta-box-notes.php:37
 #: packages/wp-pay/core/views/meta-box-payment-info.php:27
 #: packages/wp-pay/core/views/meta-box-payment-refunds.php:29
@@ -2083,10 +2083,10 @@ msgstr ""
 #: packages/wp-pay-gateways/ems-e-commerce/src/Gateway.php:232
 #: packages/wp-pay-gateways/mollie/views/page-customer.php:225
 #: packages/wp-pay-gateways/mollie/views/page-mandate.php:147
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:180
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:181
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:315
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:316
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:182
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:183
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:317
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:318
 #: packages/wp-pay/core/views/meta-box-gateway-payment-methods.php:35
 #: packages/wp-pay/core/views/meta-box-payment-info.php:44
 #: packages/wp-pay/core/views/meta-box-payment-subscription.php:52
@@ -2118,7 +2118,7 @@ msgstr ""
 
 #: packages/woocommerce/action-scheduler/classes/ActionScheduler_AdminView.php:321
 #: packages/woocommerce/action-scheduler/classes/ActionScheduler_ListTable.php:107
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:322
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:324
 #: packages/wp-pay/core/views/meta-box-subscription-info.php:115
 #: packages/wp-pay/core/views/meta-box-subscription-phases.php:48
 #: packages/wp-pay/core/views/subscription-details.php:72
@@ -3052,7 +3052,7 @@ msgstr "Contact Form 7 inzending @ %s"
 #. translators: %s: payment number
 #: packages/wp-pay-extensions/contact-form-7/src/Pronamic.php:133
 #: packages/wp-pay-extensions/easy-digital-downloads/psr-4/Extension.php:301
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:755
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:761
 #: packages/wp-pay-gateways/mollie/views/page-payment.php:73
 #, php-format
 msgid "Payment %s"
@@ -3144,8 +3144,8 @@ msgid "Add company name field to purchase form fields"
 msgstr "Voeg veld voor bedrijfsnaam toe aan afrekenvelden"
 
 #: packages/wp-pay-extensions/easy-digital-downloads/psr-4/CompanyNameController.php:176
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:193
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:320
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:195
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:322
 #: packages/wp-pay/core/views/meta-box-gateway-test.php:312
 #: packages/wp-pay/core/views/meta-box-payment-info.php:422
 #: packages/wp-pay/core/views/meta-box-subscription-info.php:185
@@ -3238,7 +3238,7 @@ msgstr "%1$s - %2$s"
 
 #. translators: %s: admin label
 #: packages/wp-pay-extensions/easy-digital-downloads/psr-4/Gateway.php:174
-#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:191
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:385
 #, php-format
 msgid "%s Settings"
 msgstr "%s instellingen"
@@ -3250,7 +3250,7 @@ msgid "Configure the %s settings"
 msgstr "Configureer de %s instellingen"
 
 #: packages/wp-pay-extensions/easy-digital-downloads/psr-4/Gateway.php:181
-#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:214
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:408
 msgid "Gateway Configuration"
 msgstr "Betalingsgateway configuratie"
 
@@ -3262,7 +3262,7 @@ msgstr "Afrekenen label"
 #: packages/wp-pay-extensions/memberpress/src/Gateways/Gateway.php:904
 #: packages/wp-pay-extensions/woocommerce/src/Gateway.php:305
 #: packages/wp-pay-gateways/adyen/views/checkout-drop-in.php:62
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:192
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:194
 #: packages/wp-pay/core/views/meta-box-payment-info.php:82
 #: packages/wp-pay/core/views/meta-box-payment-refunds.php:32
 #: packages/wp-pay/core/views/meta-box-payment-subscription.php:73
@@ -3286,9 +3286,9 @@ msgstr "Beschikbare tags: %s"
 
 #: packages/wp-pay-extensions/easy-digital-downloads/psr-4/Gateway.php:306
 #: packages/wp-pay-extensions/easy-digital-downloads/psr-4/Gateway.php:587
-#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:306
-#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:333
-#: packages/wp-pay/core/src/PagesController.php:249
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:500
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:527
+#: packages/wp-pay/core/src/PagesController.php:247
 msgid "Payment Error"
 msgstr "Betalingsfout"
 
@@ -3526,7 +3526,7 @@ msgstr "Give donatie %s"
 #: packages/wp-pay-extensions/gravityforms/src/PaymentAddOn.php:128
 #: packages/wp-pay-extensions/gravityforms/src/PaymentAddOn.php:303
 #: packages/wp-pay-extensions/memberpress/src/Gateways/Gateway.php:750
-#: packages/wp-pay/core/src/Admin/AdminModule.php:871
+#: packages/wp-pay/core/src/Admin/AdminModule.php:869
 #: packages/wp-pay/core/views/form.php:46
 #: packages/wp-pay/core/views/subscription-mandate.php:271
 #: packages/wp-pay/core/views/subscription-renew.php:111
@@ -3794,7 +3794,7 @@ msgid "This form doesn’t have any pay feeds. Let’s go %1$screate one%2$s."
 msgstr "Dit formulier heeft nog geen betalingsfeeds. %1$sMaak er één aan%2$s."
 
 #: packages/wp-pay-extensions/gravityforms/src/PaymentAddOn.php:570
-#: packages/wp-pay/core/src/PagesController.php:222
+#: packages/wp-pay/core/src/PagesController.php:220
 msgid "Payment Completed"
 msgstr "Betaling voltooid"
 
@@ -3811,7 +3811,7 @@ msgid "Subscription Created"
 msgstr "Abonnement aangemaakt"
 
 #: packages/wp-pay-extensions/gravityforms/src/PaymentAddOn.php:576
-#: packages/wp-pay/core/src/PagesController.php:267
+#: packages/wp-pay/core/src/PagesController.php:265
 msgid "Subscription Canceled"
 msgstr "Abonnement geannuleerd"
 
@@ -3900,11 +3900,11 @@ msgid "Status pages"
 msgstr "Statuspagina's"
 
 #: packages/wp-pay-extensions/gravityforms/views/html-admin-feed-settings.php:120
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:185
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:186
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:528
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:319
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:563
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:187
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:188
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:530
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:321
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:565
 #: packages/wp-pay/core/src/Subscriptions/SubscriptionPostType.php:51
 #: packages/wp-pay/core/views/meta-box-gateway-test.php:435
 #: packages/wp-pay/core/views/meta-box-payment-subscription.php:44
@@ -4380,8 +4380,8 @@ msgid "payment method update"
 msgstr "betaalmethode wijzigen"
 
 #: packages/wp-pay-extensions/memberpress/src/Gateways/Gateway.php:1022
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:665
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:666
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:671
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:672
 msgid "Update payment method"
 msgstr "Betaalmethode wijzigen"
 
@@ -4411,10 +4411,10 @@ msgid "Next payment at %s"
 msgstr "Volgende betaling op %s"
 
 #: packages/wp-pay-extensions/memberpress/views/subscription-form.php:95
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:518
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:852
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:853
-#: packages/wp-pay/core/src/Subscriptions/SubscriptionPeriod.php:267
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:520
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:854
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:855
+#: packages/wp-pay/core/src/Subscriptions/SubscriptionPeriod.php:266
 #: packages/wp-pay/core/views/meta-box-payment-info.php:575
 #: packages/wp-pay/core/views/meta-box-subscription-info.php:157
 #: packages/wp-pay/core/views/meta-box-subscription-payments.php:137
@@ -4459,8 +4459,8 @@ msgid "Completed"
 msgstr "Voltooid"
 
 #: packages/wp-pay-extensions/ninjaforms/src/PaymentGateway.php:246
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:269
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:382
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:271
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:384
 #: packages/wp-pay/core/views/meta-box-payment-refunds.php:59
 msgid "Unknown"
 msgstr "Onbekend"
@@ -4469,113 +4469,142 @@ msgstr "Onbekend"
 msgid "Delayed actions"
 msgstr "Uitgestelde acties"
 
-#: packages/wp-pay-extensions/restrict-content-pro/pronamic-pay-restrict-content.php:71
-#: packages/wp-pay-gateways/mollie/pronamic-pay-mollie.php:51
-msgid "https://www.pronamicpay.com/en/manuals/how-to-connect-mollie-to-wordpress-with-pronamic-pay/"
-msgstr "https://www.pronamicpay.com/nl/handleidingen/hoe-je-mollie-aan-wordpress-koppelt-met-pronamic-pay/"
-
 #. translators: %s: Restrict Content Pro
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:537
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:543
 #, php-format
 msgid "Subscription activated by %s."
 msgstr "Abonnement geactiveerd door %s."
 
 #. translators: %s: Restrict Content Pro
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:545
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:551
 #, php-format
 msgid "Subscription canceled by %s."
 msgstr "Abonnement geannuleerd door %s."
 
 #. translators: %s: Restrict Content Pro
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:553
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:559
 #, php-format
 msgid "Subscription expired by %s."
 msgstr "Abonnement verlopen door %s."
 
 #. translators: %s: Restrict Content Pro
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:561
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:567
 #, php-format
 msgid "Subscription pending by %s."
 msgstr "Abonnement in afwachting door %s."
 
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:773
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:779
 msgid "Restrict Content Pro Payment"
 msgstr "Restrict Content Pro betaling"
 
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:812
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:818
 msgid "Restrict Content Pro Membership"
 msgstr "Restrict Content Pro lidmaatschap"
 
 #. translators: %s: source id
-#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:841
+#: packages/wp-pay-extensions/restrict-content-pro/src/Extension.php:847
 #, php-format
 msgid "Membership %s"
 msgstr "Membership %s"
 
-#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:203
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:158
+msgid "Creating a subscription with an immediate charge is not supported."
+msgstr ""
+
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:170
+msgid "The membership is not active."
+msgstr ""
+
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:179
+msgid "The membership is not changed from a previous membership."
+msgstr ""
+
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:190
+msgid "The previous membership has no Pronamic Pay subscription."
+msgstr ""
+
+#. translators: 1: previous Restrict Content Pro membership ID, 2: new Restrict Content Pro membership ID
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:216
+#, php-format
+msgid "Subscription moved from Restrict Content Pro membership %1$s to membership %2$s because the membership level was changed."
+msgstr ""
+
+#. translators: 1: Pronamic Pay subscription ID, 2: new Restrict Content Pro membership ID
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:239
+#, php-format
+msgid "Pronamic Pay subscription %1$s moved to membership %2$s."
+msgstr ""
+
+#. translators: 1: Pronamic Pay subscription ID, 2: previous Restrict Content Pro membership ID
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:257
+#, php-format
+msgid "Pronamic Pay subscription %1$s moved from membership %2$s."
+msgstr ""
+
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:397
 msgid "Checkout label"
 msgstr "Afrekenen label"
 
-#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:208
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:402
 msgid "Enter a label to display at checkout."
 msgstr "Vul een label in om te tonen bij het afrekenen."
 
-#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:229
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:423
 msgid "Choose your configuration."
 msgstr "Kies je configuratie."
 
 #. translators: %s: JSON encoded payment data
-#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:329
+#: packages/wp-pay-extensions/restrict-content-pro/src/Gateways/Gateway.php:523
 #, php-format
 msgid "Payment creation failed before sending buyer to the payment provider. Error: %s"
 msgstr "Het aanmaken van een betaling mislukte voordat de koper doorgestuurd werd naar de betaalprovider. Betalingsinformatie: %s"
 
 #. translators: %s: Potential WordPress user ID.
-#: packages/wp-pay-extensions/restrict-content-pro/src/Upgrade216.php:359
+#: packages/wp-pay-extensions/restrict-content-pro/src/Upgrade216.php:362
 #, php-format
 msgid "Since Restrict Content Pro 3 a subscription must be linked to a Restrict Content Pro membership. Unfortunately, this subscription could not be linked to a Restrict Content Pro membership based on the source ID %s. That is why this subscription has been put on hold so that it can be corrected manually."
 msgstr "Sinds Restrict Content Pro 3 worden abonnementen aan een Restrict Content Pro lidmaatschap gekoppeld. Helaas kon dit abonnement niet aan een Restrict Content Pro lidmaatschap gekoppeld worden op basis van de bron ID %s. Dit abonnement is daarom in de wacht gezet, zodat dit handmatig gecontroleerd kan worden."
 
 #. translators: 1: Old source, 2: Old source ID, 3: New source, 4: New source ID.
-#: packages/wp-pay-extensions/restrict-content-pro/src/Upgrade216.php:386
+#: packages/wp-pay-extensions/restrict-content-pro/src/Upgrade216.php:389
 #, php-format
 msgid "Since Restrict Content Pro 3 a subscription must be linked to a Restrict Content Pro membership. That's why source \"%1$s\" with ID \"%2$s\" was updated to source \"%3$s\" with ID \"%4$s\"."
 msgstr "Sinds Restrict Content Pro 3 wordt een abonnement aan een Restrict Content Pro lidmaatschap gekoppeld worden. Daarom is bron \"%1$s\" met ID \"%2$s\" bijgewerkt naar bron \"%3$s\" met ID \"%4$s\"."
 
 #. translators: 1: Old source, 2: Old source ID, 3: New source, 4: New source ID.
-#: packages/wp-pay-extensions/restrict-content-pro/src/Upgrade216.php:493
+#: packages/wp-pay-extensions/restrict-content-pro/src/Upgrade216.php:491
 #, php-format
-msgid "Since Restrict Content Pro 3 a payment must be linked to a Restrict Content Pro payment. That's why source \"%1$s\" with ID \"%2$s\" was updated to source \"%3$s\" with ID %4$s\"."
-msgstr "Sinds Restrict Content Pro 3 wordt een betaling aan een Restrict Content Pro betaling gekoppeld worden. Daarom is bron \"%1$s\" met ID \"%2$s\" bijgewerkt naar bron \"%3$s\" met ID \"%4$s\"."
+msgid "Since Restrict Content Pro 3 a payment must be linked to a Restrict Content Pro payment. That's why source \"%1$s\" with ID \"%2$s\" was updated to source \"%3$s\" with ID \"%4$s\"."
+msgstr ""
 
 #. translators: %s: Restrict Content Pro payment ID
-#: packages/wp-pay-extensions/restrict-content-pro/src/Util.php:50
+#: packages/wp-pay-extensions/restrict-content-pro/src/Util.php:51
 #, php-format
 msgid "Restrict Content Pro payment %s"
 msgstr "Restrict Content Pro betaling %s"
 
 #. translators: %s: Subscription name
-#: packages/wp-pay-extensions/restrict-content-pro/src/Util.php:168
+#: packages/wp-pay-extensions/restrict-content-pro/src/Util.php:205
 #, fuzzy,php-format
 msgid "Trial \"%s\""
 msgstr "Proef"
 
-#: packages/wp-pay-extensions/restrict-content-pro/src/Util.php:197
+#: packages/wp-pay-extensions/restrict-content-pro/src/Util.php:234
 #: packages/wp-pay/core/views/meta-box-payment-lines.php:56
 msgid "Discount"
 msgstr "Korting"
 
 #. translators: %s: Restrict Content Pro discount code
-#: packages/wp-pay-extensions/restrict-content-pro/src/Util.php:202
+#: packages/wp-pay-extensions/restrict-content-pro/src/Util.php:239
 #, php-format
 msgid "Discount code `%s`"
 msgstr "Kortingscode `%s`"
 
-#: packages/wp-pay-extensions/restrict-content-pro/src/Util.php:226
+#: packages/wp-pay-extensions/restrict-content-pro/src/Util.php:263
 msgid "Fees"
 msgstr "Vergoedingen"
 
-#: packages/wp-pay-extensions/restrict-content-pro/src/Util.php:250
+#: packages/wp-pay-extensions/restrict-content-pro/src/Util.php:287
 #, fuzzy
 msgid "Credits"
 msgstr "Creditcard"
@@ -4819,8 +4848,8 @@ msgid "With the introduction of the new iDEAL (2.0) in mid-2024, it is recommend
 msgstr ""
 
 #: packages/wp-pay-extensions/woocommerce/src/Gateway.php:466
-#: packages/wp-pay/core/src/Admin/AdminModule.php:819
-#: packages/wp-pay/core/src/Admin/AdminModule.php:820
+#: packages/wp-pay/core/src/Admin/AdminModule.php:817
+#: packages/wp-pay/core/src/Admin/AdminModule.php:818
 #: packages/wp-pay/core/src/Subscriptions/SubscriptionPostType.php:48
 #: packages/wp-pay/core/src/Subscriptions/SubscriptionPostType.php:50
 #: packages/wp-pay/core/src/Subscriptions/SubscriptionPostType.php:61
@@ -5325,8 +5354,8 @@ msgid "Checkout"
 msgstr "Afrekenen"
 
 #: packages/wp-pay-gateways/adyen/views/checkout-drop-in.php:56
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:189
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:507
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:191
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:509
 #: packages/wp-pay/core/src/Payments/PaymentPostType.php:49
 #: packages/wp-pay/core/views/meta-box-subscription-payments.php:107
 #: packages/wp-pay/core/views/redirect-via-html.php:76
@@ -5498,6 +5527,10 @@ msgstr "De notificatie URL die wordt meegestuurd met elke transactie om de autom
 #: packages/wp-pay-gateways/ems-e-commerce/src/Listener.php:41
 msgid "EMS"
 msgstr "EMS"
+
+#: packages/wp-pay-gateways/mollie/pronamic-pay-mollie.php:51
+msgid "https://www.pronamicpay.com/en/manuals/how-to-connect-mollie-to-wordpress-with-pronamic-pay/"
+msgstr "https://www.pronamicpay.com/nl/handleidingen/hoe-je-mollie-aan-wordpress-koppelt-met-pronamic-pay/"
 
 #: packages/wp-pay-gateways/mollie/src/Admin.php:135
 #: packages/wp-pay-gateways/mollie/src/Admin.php:136
@@ -6003,7 +6036,7 @@ msgstr ""
 msgid "No payment found by `payment_id` variable: %s."
 msgstr "Geen betaling ID opgegeven in de parameter `payment_id`."
 
-#: packages/wp-pay-gateways/omnikassa-2/src/ReturnController.php:156
+#: packages/wp-pay-gateways/omnikassa-2/src/ReturnController.php:172
 msgid "Rabo Smart Pay return URL requested:"
 msgstr "Rabo Smart Pay return URL aangevraagd:"
 
@@ -6024,36 +6057,72 @@ msgid "Invalid Rabo Smart Pay gateway."
 msgstr "Ongeldige Rabo Smart Pay gateway."
 
 #. translators: %s: error message
-#: packages/wp-pay-gateways/pay-nl/src/Client.php:93
-#, fuzzy,php-format
-msgid "Unknown response from Pay.nl: \"%s\"."
-msgstr "Onbekend antwoord van Pay.nl."
-
-#: packages/wp-pay-gateways/pay-nl/src/Client.php:112
-msgid "Unknown response from Pay.nl error."
-msgstr "Onbekend antwoord van Pay.nl fout."
-
-#: packages/wp-pay-gateways/pay-nl/src/Client.php:129
-msgid "Unknown Pay.nl error."
-msgstr "Onbekende Pay.nl fout."
-
-#: packages/wp-pay-gateways/pay-nl/src/Integration.php:54
-msgid "Token"
-msgstr "Token"
-
-#: packages/wp-pay-gateways/pay-nl/src/Integration.php:57
-#, fuzzy
-msgid "Token as mentioned at <strong>Merchant → API Tokens</strong> in the Pay. dashboard."
-msgstr "Token zoals vermeld in het dashboard van de betalingsprovider op de pagina <strong>Merchant » Bedrijf (aansluiting)</strong>."
-
-#: packages/wp-pay-gateways/pay-nl/src/Integration.php:63
-msgid "Sales location code"
+#: packages/wp-pay-gateways/pay-nl/src/Client.php:117
+#, php-format
+msgid "Request to Pay.nl failed: \"%s\"."
 msgstr ""
 
-#: packages/wp-pay-gateways/pay-nl/src/Integration.php:66
-#, fuzzy
-msgid "Sales location code as mentioned at <strong>Settings → Sales locations</strong> in the Pay. dashboard."
-msgstr "Service ID zoals vermeld in het dashboard van de betalingsprovider op de pagina <strong>Beheren » Diensten</strong>."
+#. translators: %s: HTTP status code
+#: packages/wp-pay-gateways/pay-nl/src/Client.php:148
+#, php-format
+msgid "Unknown response from Pay.nl with status code %s."
+msgstr ""
+
+#. translators: %s: HTTP status code
+#: packages/wp-pay-gateways/pay-nl/src/Client.php:172
+#, php-format
+msgid "Pay. denied the request (HTTP status code %s). Please check the token code, API token and service ID in the gateway configuration."
+msgstr ""
+
+#. translators: %s: HTTP status code
+#: packages/wp-pay-gateways/pay-nl/src/Client.php:176
+#, php-format
+msgid "Too many requests to Pay. (HTTP status code %s). Please try again later."
+msgstr ""
+
+#. translators: %s: HTTP status code
+#: packages/wp-pay-gateways/pay-nl/src/Client.php:180
+#, php-format
+msgid "Error response from Pay.nl with status code %s."
+msgstr ""
+
+#. translators: %d: Action Scheduler action ID
+#: packages/wp-pay-gateways/pay-nl/src/ExchangeController.php:115
+#, php-format
+msgid "Pay. exchange call received. The payment status will be requested asynchronously via action ID %d."
+msgstr ""
+
+#: packages/wp-pay-gateways/pay-nl/src/ExchangeController.php:120
+msgid "Pay. exchange call received. The payment status will be requested immediately."
+msgstr ""
+
+#: packages/wp-pay-gateways/pay-nl/src/Gateway.php:481
+msgid "Unable to create refund for payment without transaction ID."
+msgstr ""
+
+#: packages/wp-pay-gateways/pay-nl/src/Integration.php:78
+msgid "Token code"
+msgstr ""
+
+#: packages/wp-pay-gateways/pay-nl/src/Integration.php:81
+msgid "Optional. Token code as mentioned at <strong>Merchant → Company information</strong> in the Pay. dashboard."
+msgstr ""
+
+#: packages/wp-pay-gateways/pay-nl/src/Integration.php:87
+msgid "API token"
+msgstr ""
+
+#: packages/wp-pay-gateways/pay-nl/src/Integration.php:90
+msgid "API token as mentioned at <strong>Merchant → Company information</strong> in the Pay. dashboard."
+msgstr ""
+
+#: packages/wp-pay-gateways/pay-nl/src/Integration.php:96
+msgid "Service ID"
+msgstr ""
+
+#: packages/wp-pay-gateways/pay-nl/src/Integration.php:99
+msgid "Service ID as mentioned at <strong>Settings → Sales locations</strong> in the Pay. dashboard."
+msgstr ""
 
 #: packages/wp-pay/core/src/Admin/AdminAboutPage.php:68
 msgid "About Pronamic Pay"
@@ -6070,15 +6139,15 @@ msgstr "Variant"
 
 #: packages/wp-pay/core/src/Admin/AdminGatewayPostType.php:76
 #: packages/wp-pay/core/src/Admin/AdminGatewayPostType.php:175
-#: packages/wp-pay/core/src/Admin/AdminModule.php:915
+#: packages/wp-pay/core/src/Admin/AdminModule.php:913
 #: packages/wp-pay/core/views/meta-box-gateway-config.php:76
 #: packages/wp-pay/core/views/pointer-dashboard.php:16
 msgid "Dashboard"
 msgstr "Dashboard"
 
 #: packages/wp-pay/core/src/Admin/AdminGatewayPostType.php:512
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:680
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:736
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:682
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:738
 msgid "M j, Y @ H:i"
 msgstr "j F Y H:i"
 
@@ -6210,13 +6279,13 @@ msgid "SHA1 hashing algorithm is not available for Pronamic Pay"
 msgstr "SHA1 hashing algoritme is niet beschikbaar"
 
 #. translators: %s: order ID
-#: packages/wp-pay/core/src/Admin/AdminModule.php:429
+#: packages/wp-pay/core/src/Admin/AdminModule.php:427
 #, php-format
 msgid "Test %s"
 msgstr "Test %s"
 
 #. translators: %d: payments pending count
-#: packages/wp-pay/core/src/Admin/AdminModule.php:763
+#: packages/wp-pay/core/src/Admin/AdminModule.php:761
 #, php-format
 msgid "%d payment pending"
 msgid_plural "%d payments pending"
@@ -6224,22 +6293,22 @@ msgstr[0] "%d betaling in afwachting"
 msgstr[1] "%d betalingen in afwachting"
 
 #. translators: %d: subscriptions on hold count
-#: packages/wp-pay/core/src/Admin/AdminModule.php:772
+#: packages/wp-pay/core/src/Admin/AdminModule.php:770
 #, php-format
 msgid "%d subscription on hold"
 msgid_plural "%d subscriptions on hold"
 msgstr[0] "%d abonnement in de wacht"
 msgstr[1] "%d abonnementen in de wacht"
 
-#: packages/wp-pay/core/src/Admin/AdminModule.php:827
-#: packages/wp-pay/core/src/Admin/AdminModule.php:828
+#: packages/wp-pay/core/src/Admin/AdminModule.php:825
+#: packages/wp-pay/core/src/Admin/AdminModule.php:826
 #: packages/wp-pay/core/src/GatewayPostType.php:70
 #: packages/wp-pay/core/views/pointer-gateways.php:16
 msgid "Configurations"
 msgstr "Configuraties"
 
-#: packages/wp-pay/core/src/Admin/AdminModule.php:834
-#: packages/wp-pay/core/src/Admin/AdminModule.php:835
+#: packages/wp-pay/core/src/Admin/AdminModule.php:832
+#: packages/wp-pay/core/src/Admin/AdminModule.php:833
 #: packages/wp-pay/core/views/pointer-settings.php:16
 msgid "Settings"
 msgstr "Instellingen"
@@ -6249,7 +6318,7 @@ msgid "Check Payment Status"
 msgstr "Controleer betalingsstatus"
 
 #. translators: %s: number updated payments
-#: packages/wp-pay/core/src/Admin/AdminPaymentBulkActions.php:175
+#: packages/wp-pay/core/src/Admin/AdminPaymentBulkActions.php:173
 #, php-format
 msgid "%s payment updated."
 msgid_plural "%s payments updated."
@@ -6257,7 +6326,7 @@ msgstr[0] "%s betaling bijgewerkt."
 msgstr[1] "%s betalingen bijgewerkt."
 
 #. translators: %s: number skipped payments
-#: packages/wp-pay/core/src/Admin/AdminPaymentBulkActions.php:189
+#: packages/wp-pay/core/src/Admin/AdminPaymentBulkActions.php:187
 #, php-format
 msgid "%s payment is not updated because it already has a final payment status."
 msgid_plural "%s payments are not updated because they already have a final payment status."
@@ -6265,105 +6334,105 @@ msgstr[0] "%s betaling is niet bijgewerkt, omdat deze reeds een definitieve beta
 msgstr[1] "%s betalingen zijn niet bijgewerkt, omdat deze reeds een definitieve betalingsstatus hebben."
 
 #. translators: %s: gateways lists
-#: packages/wp-pay/core/src/Admin/AdminPaymentBulkActions.php:222
+#: packages/wp-pay/core/src/Admin/AdminPaymentBulkActions.php:220
 #, php-format
 msgid "Requesting the current payment status is unsupported by %s."
 msgstr "Het opvragen van de huidige betalingsstatus wordt niet ondersteund door %s."
 
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:149
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:151
 msgid "Payment status updated."
 msgstr "Betalingsstatus is bijgewerkt."
 
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:190
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:192
 #: packages/wp-pay/core/views/meta-box-subscription-payments.php:108
 msgid "Transaction"
 msgstr "Transactie"
 
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:293
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:295
 msgid "Recurring payment"
 msgstr "Terugkerende betaling"
 
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:297
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:299
 msgid "First of recurring payment"
 msgstr "Eerste van terugkerende betaling"
 
 #. translators: 1: edit post link with post ID, 2: source description, 3: source ID text
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:370
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:450
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:372
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:452
 #, php-format
 msgid "%1$s for %2$s %3$s"
 msgstr "%1$s voor %2$s %3$s"
 
 #. translators: %s: formatted amount
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:440
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:442
 #, php-format
 msgid "%s refunded"
 msgstr "%s terugbetaald"
 
 #. translators: %s: formatted amount
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:452
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:454
 #, php-format
 msgid "%s charged back"
 msgstr "%s teruggeboekt"
 
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:516
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:572
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:518
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:574
 msgid "Payment Lines"
 msgstr "Betalingsregels"
 
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:538
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:540
 msgid "Refunds"
 msgstr "Terugbetalingen"
 
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:547
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:599
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:549
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:601
 msgid "Notes"
 msgstr "Notities"
 
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:556
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:608
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:558
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:610
 #: packages/wp-pay/core/views/meta-box-payment-update.php:140
 #: packages/wp-pay/core/views/meta-box-subscription-update.php:235
 msgid "Update"
 msgstr "Bijwerken"
 
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:684
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:690
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:686
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:692
 #: packages/wp-pay/core/src/Payments/PaymentPostType.php:72
 msgid "Payment updated."
 msgstr "Betaling bijgewerkt."
 
 #. translators: %s: date and time of the revision
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:694
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:696
 #, php-format
 msgid "Payment restored to revision from %s."
 msgstr "Betaling hersteld naar revisie van %s."
 
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:697
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:699
 #: packages/wp-pay/core/src/Payments/PaymentPostType.php:68
 msgid "Payment published."
 msgstr "Betaling gepubliceerd."
 
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:699
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:701
 msgid "Payment saved."
 msgstr "Betaling opgeslagen."
 
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:701
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:703
 msgid "Payment submitted."
 msgstr "Betaling geplaatst."
 
 #. translators: %s: scheduled date
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:704
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:706
 #, php-format
 msgid "Payment scheduled for: %s."
 msgstr "Betaling ingepland voor: %s."
 
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:706
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:708
 msgid "Payment draft updated."
 msgstr "Concept betaling bijgewerkt."
 
-#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:760
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:816
+#: packages/wp-pay/core/src/Admin/AdminPaymentPostType.php:762
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:818
 msgid "Action failed. Please refresh the page and retry."
 msgstr "Actie mislukt. Ververs de pagina en probeer het opnieuw."
 
@@ -6415,62 +6484,62 @@ msgid "Inactive"
 msgstr "Inactief"
 
 #. translators: %d: payment ID
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:240
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:242
 #, php-format
 msgid "Payment #%d"
 msgstr "Betaling #%d"
 
 #. translators: %s: payment post edit link
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:261
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:263
 #, php-format
 msgid "%s has been created."
 msgstr "%s is aangemaakt."
 
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:323
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:325
 msgid "Next payment"
 msgstr "Volgende betaling"
 
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:581
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:583
 msgid "Phases"
 msgstr "Fases"
 
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:740
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:746
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:742
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:748
 #: packages/wp-pay/core/src/Subscriptions/SubscriptionPostType.php:74
 msgid "Subscription updated."
 msgstr "Abonnement bijgewerkt."
 
 #. translators: %s: date and time of the revision
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:750
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:752
 #, php-format
 msgid "Subscription restored to revision from %s."
 msgstr "Abonnement hersteld naar revisie van %s."
 
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:753
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:755
 #: packages/wp-pay/core/src/Subscriptions/SubscriptionPostType.php:70
 msgid "Subscription published."
 msgstr "Abonnement gepubliceerd."
 
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:755
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:757
 msgid "Subscription saved."
 msgstr "Abonnement opgeslagen."
 
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:757
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:759
 msgid "Subscription submitted."
 msgstr "Abonnement ingediend."
 
 #. translators: %s: scheduled date
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:760
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:762
 #, php-format
 msgid "Subscription scheduled for: %s."
 msgstr "Abonnement gepland voor: %s."
 
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:762
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:764
 msgid "Subscription draft updated."
 msgstr "Abonnement concept bijgewerkt."
 
 #. translators: %1: old formatted date, %2: new formatted date
-#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:851
+#: packages/wp-pay/core/src/Admin/AdminSubscriptionPostType.php:853
 #, php-format
 msgid "Next payment date updated from %1$s to %2$s."
 msgstr "Volgende betalingsdatum bijgewerkt van %1$s naar %2$s."
@@ -6992,63 +7061,63 @@ msgstr "De pagina waarnaar een gebruiker op basis van de de betalingsstatus word
 msgid "Set default pages"
 msgstr "Standaardpagina's instellen"
 
-#: packages/wp-pay/core/src/PagesController.php:223
+#: packages/wp-pay/core/src/PagesController.php:221
 msgid "payment-completed"
 msgstr "betaling-voltooid"
 
-#: packages/wp-pay/core/src/PagesController.php:226
+#: packages/wp-pay/core/src/PagesController.php:224
 msgid "The payment has been successfully completed."
 msgstr "Het betalingsproces is succesvol voltooid."
 
-#: packages/wp-pay/core/src/PagesController.php:231
+#: packages/wp-pay/core/src/PagesController.php:229
 msgid "Payment Canceled"
 msgstr "Betaling geannuleerd"
 
-#: packages/wp-pay/core/src/PagesController.php:232
+#: packages/wp-pay/core/src/PagesController.php:230
 msgid "payment-canceled"
 msgstr "betaling-geannuleerd"
 
-#: packages/wp-pay/core/src/PagesController.php:235
+#: packages/wp-pay/core/src/PagesController.php:233
 msgid "You have canceled the payment."
 msgstr "De betaling is geannuleerd."
 
-#: packages/wp-pay/core/src/PagesController.php:240
+#: packages/wp-pay/core/src/PagesController.php:238
 msgid "Payment Expired"
 msgstr "Betaling verlopen"
 
-#: packages/wp-pay/core/src/PagesController.php:241
+#: packages/wp-pay/core/src/PagesController.php:239
 msgid "payment-expired"
 msgstr "betaling-verlopen"
 
-#: packages/wp-pay/core/src/PagesController.php:244
+#: packages/wp-pay/core/src/PagesController.php:242
 msgid "Your payment session has expired."
 msgstr "De betalingssessie is verlopen."
 
-#: packages/wp-pay/core/src/PagesController.php:250
+#: packages/wp-pay/core/src/PagesController.php:248
 msgid "payment-error"
 msgstr "betalingsfout"
 
-#: packages/wp-pay/core/src/PagesController.php:253
+#: packages/wp-pay/core/src/PagesController.php:251
 msgid "An error has occurred during payment."
 msgstr "Er is een fout opgetreden tijdens het betalen."
 
-#: packages/wp-pay/core/src/PagesController.php:258
+#: packages/wp-pay/core/src/PagesController.php:256
 msgid "Payment Status Unknown"
 msgstr "Betalingsstatus onbekend"
 
-#: packages/wp-pay/core/src/PagesController.php:259
+#: packages/wp-pay/core/src/PagesController.php:257
 msgid "payment-unknown"
 msgstr "betaling-onbekend"
 
-#: packages/wp-pay/core/src/PagesController.php:262
+#: packages/wp-pay/core/src/PagesController.php:260
 msgid "The payment status is unknown."
 msgstr "De status van de betaling is onbekend."
 
-#: packages/wp-pay/core/src/PagesController.php:268
+#: packages/wp-pay/core/src/PagesController.php:266
 msgid "subscription-canceled"
 msgstr "abonnement-geannuleerd"
 
-#: packages/wp-pay/core/src/PagesController.php:271
+#: packages/wp-pay/core/src/PagesController.php:269
 msgid "The subscription has been canceled."
 msgstr "Het abonnement is opgezegd."
 
@@ -7243,26 +7312,26 @@ msgstr "Betalingsstatus gewijzigd van “%1$s” naar “%2$s”."
 msgid "Payment status check at gateway by %s."
 msgstr "Status opvragen bij betalingsprovider door %s."
 
-#: packages/wp-pay/core/src/Plugin.php:654
+#: packages/wp-pay/core/src/Plugin.php:652
 msgid "Something went wrong with the payment. Please try again or pay another way."
 msgstr "Er ging iets mis met de betaling. Probeer het opnieuw of betaal op een andere manier."
 
-#: packages/wp-pay/core/src/Plugin.php:697
+#: packages/wp-pay/core/src/Plugin.php:695
 msgid "— Select Configuration —"
 msgstr "— Selecteer configuratie —"
 
 #. translators: %d: Gateway configuration ID
-#: packages/wp-pay/core/src/Plugin.php:1020
+#: packages/wp-pay/core/src/Plugin.php:1012
 #, fuzzy,php-format
 msgid "Payment failed because gateway configuration with ID `%d` does not exist."
 msgstr "Kan terugbetaling niet verwerken, omdat gateway configuratie niet bestaat."
 
-#: packages/wp-pay/core/src/Plugin.php:1140
+#: packages/wp-pay/core/src/Plugin.php:1132
 msgid "Unable to process refund as gateway could not be found."
 msgstr "Kan de terugbetaling niet verwerken omdat de gateway niet kan worden gevonden."
 
 #. translators: %s: payment title
-#: packages/wp-pay/core/src/Subscriptions/SubscriptionHelper.php:60
+#: packages/wp-pay/core/src/Subscriptions/SubscriptionHelper.php:53
 #, php-format
 msgid "Subscription for %s"
 msgstr "Abonnement voor %s"
