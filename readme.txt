@@ -85,7 +85,7 @@ Automatic updates should work like a charm; as always though, ensure you backup 
 4. Subscription details with phases and payments.
 5. Payment gateway configurations for multiple providers.
 6. Mollie configuration with API key.
-7. Settings with the default gateway and payment methods.
+7. Payment methods of the Mollie configuration.
 8. Reports with the payments of this year.
 9. Payment form in the block editor.
 10. Payment form on the frontend of a website.

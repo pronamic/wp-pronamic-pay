@@ -238,17 +238,18 @@ test.describe( 'Screenshots', () => {
 		await page.screenshot( { path: screenshotPath( 6 ) } );
 	} );
 
-	test( '7. Settings', async ( { admin, page } ) => {
-		await admin.visitAdminPage( 'admin.php', 'page=pronamic_pay_settings' );
+	test( '7. Mollie payment methods', async ( { admin, page } ) => {
+		await admin.visitAdminPage(
+			'post.php',
+			`post=${ state.core.config_id }&action=edit`
+		);
 		await hideNotices( page );
 
-		// `.wp-env.json` defines `PRONAMIC_PAY_DEBUG`, a live site does not.
 		await page
-			.locator( '#pronamic_pay_debug_mode' )
-			.evaluate( ( element ) => {
-				element.checked = false;
-				element.disabled = false;
-			} );
+			.locator( '#pronamic_gateway_config' )
+			.getByText( 'Payment Methods', { exact: true } )
+			.first()
+			.click();
 
 		await settle( page );
 
