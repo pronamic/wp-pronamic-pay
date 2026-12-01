@@ -5,7 +5,7 @@ Donate link: https://www.pronamic.eu/donate/?for=wp-plugin-pronamic-pay&source=w
 Requires at least: 6.8
 Tested up to: 7.1
 Requires PHP: 8.3
-Stable tag: 11.6.0
+Stable tag: 11.6.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -99,6 +99,21 @@ Automatic updates should work like a charm; as always though, ensure you backup 
 == Changelog ==
 
 <!-- Start changelog -->
+
+### [11.6.1] - 2026-12-01
+
+#### Fixed
+
+- Pay.: fixed the payment status being requested three times for each exchange call (webhook), because the exchange controller was set up for each Pay. integration, including ING Checkout. ([pronamic/wp-pronamic-pay-pay-nl#30](https://github.com/pronamic/wp-pronamic-pay-pay-nl/pull/30))
+
+#### Composer
+
+- Changed `wp-pay-gateways/pay-nl` from `v4.8.0` to `v4.8.1`.
+  - Release notes: https://github.com/pronamic/wp-pronamic-pay-pay-nl/releases/tag/v4.8.1
+
+Full Changelog: [`v11.6.0...v11.6.1`][11.6.1]
+
+[11.6.1]: https://github.com/pronamic/wp-pronamic-pay/compare/v11.6.0...v11.6.1
 
 ### [11.6.0] - 2026-12-01
 
