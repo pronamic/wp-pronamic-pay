@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d415c87a6b6d3c5b72f38054d435d8b3",
+    "content-hash": "2b700468d8a3b8464c40fc7069d5614f",
     "packages": [
         {
             "name": "automattic/jetpack-autoloader",
@@ -2053,43 +2053,53 @@
         },
         {
             "name": "wp-pay-extensions/memberpress",
-            "version": "v4.11.2",
+            "version": "v5.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pronamic/wp-pronamic-pay-memberpress.git",
-                "reference": "e4c1931f1c748fd5b6ba22368504bbcf79e47329"
+                "reference": "bc599ac595542f2398f4697a6700bc4d04aacb58"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pronamic/wp-pronamic-pay-memberpress/zipball/e4c1931f1c748fd5b6ba22368504bbcf79e47329",
-                "reference": "e4c1931f1c748fd5b6ba22368504bbcf79e47329",
+                "url": "https://api.github.com/repos/pronamic/wp-pronamic-pay-memberpress/zipball/bc599ac595542f2398f4697a6700bc4d04aacb58",
+                "reference": "bc599ac595542f2398f4697a6700bc4d04aacb58",
                 "shasum": ""
             },
             "require": {
                 "automattic/jetpack-autoloader": "^5.0 || ^6.0",
-                "php": ">=8.2",
+                "composer/installers": "^2.3",
+                "php": ">=8.3",
                 "pronamic/wp-number": "^1.4",
                 "woocommerce/action-scheduler": "^3.4 || ^4.0",
-                "wp-pay/core": "^4.9"
+                "wp-pay/core": "^4.37"
             },
             "require-dev": {
-                "bamarni/composer-bin-plugin": "^1.4",
-                "php-coveralls/php-coveralls": "^2.5",
-                "php-stubs/wp-cli-stubs": "^2.10",
-                "phpmd/phpmd": "^2.7",
-                "phpstan/phpstan": "^1.11",
-                "pronamic/memberpress": "^1.9",
-                "pronamic/pronamic-cli": "^1.0",
-                "pronamic/wp-coding-standards": "^2.0",
-                "rector/rector": "^1.2",
-                "roots/wordpress": "^6.0",
-                "szepeviktor/phpstan-wordpress": "^1.3",
-                "vimeo/psalm": "^5.25",
-                "wp-cli/wp-cli": "^2.5",
-                "wp-phpunit/wp-phpunit": "^6.1",
-                "yoast/phpunit-polyfills": "^1.0"
+                "bamarni/composer-bin-plugin": "^1.9",
+                "php-coveralls/php-coveralls": "^2.9",
+                "php-stubs/wp-cli-stubs": "^3.0",
+                "phpmd/phpmd": "^3.0",
+                "phpstan/phpstan": "^2.3",
+                "phpunit/phpunit": "^12.5",
+                "pronamic/memberpress": "^1.14",
+                "pronamic/wp-coding-standards": "^2.5",
+                "rector/rector": "^2.9",
+                "roots/wordpress": "^7.1",
+                "szepeviktor/phpstan-wordpress": "^2.0",
+                "vimeo/psalm": "^6.5",
+                "wp-cli/dist-archive-command": "*",
+                "wp-cli/wp-cli-bundle": "*",
+                "wp-phpunit/wp-phpunit": "^7.1",
+                "wp-plugin/sqlite-database-integration": "^3.1",
+                "yoast/phpunit-polyfills": "^4.0"
             },
             "type": "wordpress-plugin",
+            "extra": {
+                "installer-paths": {
+                    "vendor/{$vendor}/{$name}/": [
+                        "type:wordpress-plugin"
+                    ]
+                }
+            },
             "autoload": {
                 "psr-4": {
                     "Pronamic\\WordPress\\Pay\\Extensions\\MemberPress\\": "src/"
@@ -2125,11 +2135,11 @@
             ],
             "support": {
                 "email": "support@wp-pay.org",
-                "issues": "https://github.com/wp-pay-extensions/memberpress/issues",
-                "source": "https://github.com/wp-pay-extensions/memberpress"
+                "issues": "https://github.com/pronamic/wp-pronamic-pay-memberpress/issues",
+                "source": "https://github.com/pronamic/wp-pronamic-pay-memberpress"
             },
-            "time": "2026-11-02T14:32:41+00:00",
-            "published-time": "2026-11-02T14:32:47+00:00"
+            "time": "2026-12-04T08:43:31+00:00",
+            "published-time": "2026-12-04T08:43:37+00:00"
         },
         {
             "name": "wp-pay-extensions/ninjaforms",
@@ -2989,16 +2999,16 @@
         },
         {
             "name": "wp-pay/core",
-            "version": "v4.36.0",
+            "version": "v4.37.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pronamic/wp-pay-core.git",
-                "reference": "d42a9d3037d2d1a71dfb9eed1780ee0e4fc13860"
+                "reference": "9a9a71c421053cd5dce3536274952332b6182e01"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pronamic/wp-pay-core/zipball/d42a9d3037d2d1a71dfb9eed1780ee0e4fc13860",
-                "reference": "d42a9d3037d2d1a71dfb9eed1780ee0e4fc13860",
+                "url": "https://api.github.com/repos/pronamic/wp-pay-core/zipball/9a9a71c421053cd5dce3536274952332b6182e01",
+                "reference": "9a9a71c421053cd5dce3536274952332b6182e01",
                 "shasum": ""
             },
             "require": {
@@ -3080,8 +3090,8 @@
                 "issues": "https://github.com/wp-pay/core/issues",
                 "source": "https://github.com/wp-pay/core"
             },
-            "time": "2026-11-30T20:00:18+00:00",
-            "published-time": "2026-11-30T20:00:30+00:00"
+            "time": "2026-12-03T09:13:08+00:00",
+            "published-time": "2026-12-03T09:13:17+00:00"
         },
         {
             "name": "wp-pay/fundraising",
