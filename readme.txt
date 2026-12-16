@@ -5,7 +5,7 @@ Donate link: https://www.pronamic.eu/donate/?for=wp-plugin-pronamic-pay&source=w
 Requires at least: 6.8
 Tested up to: 7.1
 Requires PHP: 8.3
-Stable tag: 11.7.1
+Stable tag: 11.8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -96,6 +96,16 @@ Automatic updates should work like a charm; as always though, ensure you backup 
 == Changelog ==
 
 <!-- Start changelog -->
+
+### [11.8.0] - 2026-12-16
+
+#### Changed
+
+- The version number now matches Pronamic Pay Premium 11.8.0. No other changes compared to 11.7.1.
+
+Full Changelog: [`v11.7.1...v11.8.0`][11.8.0]
+
+[11.8.0]: https://github.com/pronamic/wp-pronamic-pay/compare/v11.7.1...v11.8.0
 
 ### [11.7.1] - 2026-12-16
 

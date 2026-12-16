@@ -8,6 +8,16 @@ This projects adheres to [Semantic Versioning](http://semver.org/) and [Keep a C
 
 <!-- Start changelog -->
 
+## [11.8.0] - 2026-12-16
+
+### Changed
+
+- The version number now matches Pronamic Pay Premium 11.8.0. No other changes compared to 11.7.1.
+
+Full Changelog: [`v11.7.1...v11.8.0`][11.8.0]
+
+[11.8.0]: https://github.com/pronamic/wp-pronamic-pay/compare/v11.7.1...v11.8.0
+
 ## [11.7.1] - 2026-12-16
 
 ### Changed
