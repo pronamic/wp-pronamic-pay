@@ -8,6 +8,28 @@ This projects adheres to [Semantic Versioning](http://semver.org/) and [Keep a C
 
 <!-- Start changelog -->
 
+## [11.7.1] - 2026-12-16
+
+### Changed
+
+- Ninja Forms: without a currency setting, the currency now falls back to `USD`, the Ninja Forms default.
+
+### Fixed
+
+- Ninja Forms: the "Payment Methods" field now falls back to the payment methods of the default gateway configuration if the form has no "Collect Payment" action (yet), instead of having no options. ([pronamic/pronamic-pay-with-mollie-for-ninja-forms#3](https://github.com/pronamic/pronamic-pay-with-mollie-for-ninja-forms/issues/3))
+- Ninja Forms: the options of the issuer field are now registered as a filter, because Ninja Forms applies `ninja_forms_render_options_{$type}` as a filter.
+
+### Composer
+
+- Changed `wp-pay-extensions/ninjaforms` from `v3.3.5` to `v3.4.0`.
+  - Fixed the "Payment Methods" field without a "Collect Payment" action and changed the currency fallback to `USD`.
+  - Release notes: https://github.com/pronamic/wp-pronamic-pay-ninjaforms/releases/tag/v3.3.6
+  - Release notes: https://github.com/pronamic/wp-pronamic-pay-ninjaforms/releases/tag/v3.4.0
+
+Full Changelog: [`v11.7.0...v11.7.1`][11.7.1]
+
+[11.7.1]: https://github.com/pronamic/wp-pronamic-pay/compare/v11.7.0...v11.7.1
+
 ## [11.7.0] - 2026-12-04
 
 ### Added
