@@ -5,7 +5,7 @@ Donate link: https://www.pronamic.eu/donate/?for=wp-plugin-pronamic-pay&source=w
 Requires at least: 6.8
 Tested up to: 7.1
 Requires PHP: 8.3
-Stable tag: 11.8.0
+Stable tag: 11.8.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -96,6 +96,24 @@ Automatic updates should work like a charm; as always though, ensure you backup 
 == Changelog ==
 
 <!-- Start changelog -->
+
+### [11.8.1] - 2026-12-23
+
+#### Changed
+
+- Updated the PayPal and Triodos Bank logos to their new branding.
+- The plugin package is considerably smaller, because the Triodos Bank card background no longer contains a 2.2 MB image.
+
+#### Composer
+
+- Changed `wp-pay/core` from `v4.37.0` to `v4.37.1`.
+	Release notes: https://github.com/pronamic/wp-pay-core/releases/tag/v4.37.1
+- Changed `pronamic/wp-pay-logos` from `v2.3.2` to `v2.3.4`.
+	Release notes: https://github.com/pronamic/wp-pay-logos/releases/tag/v2.3.4
+
+Full Changelog: [`v11.8.0...v11.8.1`][11.8.1]
+
+[11.8.1]: https://github.com/pronamic/wp-pronamic-pay/compare/v11.8.0...v11.8.1
 
 ### [11.8.0] - 2026-12-16
 
