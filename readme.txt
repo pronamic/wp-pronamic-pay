@@ -3,7 +3,7 @@ Contributors: pronamic, remcotolsma
 Tags: pronamic, pay, ideal, payment, gateway
 Donate link: https://www.pronamic.eu/donate/?for=wp-plugin-pronamic-pay&source=wp-plugin-readme-txt
 Requires at least: 6.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.3
 Stable tag: 11.8.2
 License: GPLv2 or later
