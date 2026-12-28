@@ -8,6 +8,31 @@ This projects adheres to [Semantic Versioning](http://semver.org/) and [Keep a C
 
 <!-- Start changelog -->
 
+## [11.10.0] - 2026-12-28
+
+### Changed
+
+- **Gravity Forms:** the icon display modes of the payment method and issuer fields now use the Gravity Forms choice markup and a stylesheet. Custom CSS for `.gfield_radio li` may need to be adjusted. Please check your forms after updating.
+- Gravity Forms: the first payment method is now selected by default in the icon display modes, unless the field has a placeholder.
+
+### Fixed
+
+- Gravity Forms: payments are now started for submissions through `admin-ajax.php` and `admin-post.php`. ([pronamic/wp-pronamic-pay-gravityforms#80](https://github.com/pronamic/wp-pronamic-pay-gravityforms/issues/80))
+- Gravity Forms: fixed the layout, keyboard accessibility and selected state of the icon display modes of the payment method and issuer fields. ([pronamic/wp-pronamic-pay-gravityforms#77](https://github.com/pronamic/wp-pronamic-pay-gravityforms/issues/77))
+- Mollie: a failure to link a Mollie customer to a WordPress user no longer aborts the start or status update of a payment. The failure is now added as a payment note. ([pronamic/wp-pronamic-pay-mollie#117](https://github.com/pronamic/wp-pronamic-pay-mollie/issues/117))
+- Gravity Forms and Mollie: fixed translations being loaded too early. ([pronamic/wp-pronamic-pay-gravityforms#76](https://github.com/pronamic/wp-pronamic-pay-gravityforms/issues/76))
+
+### Composer
+
+- Changed `wp-pay-extensions/gravityforms` from `v4.14.0` to `v4.15.0`.
+	Release notes: https://github.com/pronamic/wp-pronamic-pay-gravityforms/releases/tag/v4.15.0
+- Changed `wp-pay-gateways/mollie` from `v4.22.0` to `v4.22.1`.
+	Release notes: https://github.com/pronamic/wp-pronamic-pay-mollie/releases/tag/v4.22.1
+
+Full Changelog: [`v11.9.0...v11.10.0`][11.10.0]
+
+[11.10.0]: https://github.com/pronamic/wp-pronamic-pay/compare/v11.9.0...v11.10.0
+
 ## [11.9.0] - 2026-12-28
 
 ### Changed
