@@ -5,7 +5,7 @@ Donate link: https://www.pronamic.eu/donate/?for=wp-plugin-pronamic-pay&source=w
 Requires at least: 6.8
 Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 11.10.0
+Stable tag: 11.10.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -96,6 +96,25 @@ Automatic updates should work like a charm; as always though, ensure you backup 
 == Changelog ==
 
 <!-- Start changelog -->
+
+### [11.10.1] - 2026-12-29
+
+#### Security
+
+- EMS e-Commerce, Rabo Smart Pay and Adyen: the payment return and webhook handlers now verify that a request belongs to the payment before redirecting the visitor, so the WooCommerce order received URL is no longer exposed to unrelated requests.
+
+#### Composer
+
+- Changed `wp-pay-gateways/ems-e-commerce` from `v4.4.3` to `v4.4.4`.
+	Release notes: https://github.com/pronamic/wp-pronamic-pay-ems-e-commerce/releases/tag/v4.4.4
+- Changed `wp-pay-gateways/omnikassa-2` from `v5.0.2` to `v5.0.3`.
+	Release notes: https://github.com/pronamic/wp-pronamic-pay-rabo-smart-pay/releases/tag/v5.0.3
+- Changed `wp-pay-gateways/adyen` from `v5.1.0` to `v5.1.2`.
+	Release notes: https://github.com/pronamic/wp-pronamic-pay-adyen/releases/tag/v5.1.2
+
+Full Changelog: [`v11.10.0...v11.10.1`][11.10.1]
+
+[11.10.1]: https://github.com/pronamic/wp-pronamic-pay/compare/v11.10.0...v11.10.1
 
 ### [11.10.0] - 2026-12-28
 
